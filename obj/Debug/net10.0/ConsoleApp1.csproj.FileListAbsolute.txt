@@ -12,3 +12,4 @@ C:\Users\mio.aslev\Documents\prog\ovningar 1-5\ConsoleApp1\obj\Debug\net10.0\ref
 C:\Users\mio.aslev\Documents\prog\ovningar 1-5\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
 C:\Users\mio.aslev\Documents\prog\ovningar 1-5\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
 C:\Users\mio.aslev\Documents\prog\ovningar 1-5\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+C:\Users\mio.aslev\Documents\prog\ovningar 1-5\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.sourcelink.json
