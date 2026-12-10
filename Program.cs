@@ -87,19 +87,54 @@ using System.Runtime.InteropServices;
 //}
 //Console.ReadLine();
 
-int a = 0;
+// int a = 0;
 
-while (a < 5)
+// while (a < 5)
+// {
+//   Console.WriteLine("Skriv in ett tal!");
+//   int.TryParse(Console.ReadLine(), out int tal);
+//   if (tal > 5)
+//   {
+//   Console.WriteLine("högre än 5!");
+//   }
+
+//   a++;
+// }
+
+// string input;
+
+// while (!int.TryParse(input = Console.ReadLine(), out int tal))
+// {
+//     Console.WriteLine("Skriv in ett giltigt heltal:");
+// }
+
+int rättTal = 7;
+int gissning = 0;
+
+while (gissning != rättTal)
 {
-  Console.WriteLine("Skriv in ett tal!");
-  int.TryParse(Console.ReadLine(), out int tal);
-  if (tal > 5)
-  {
-  Console.WriteLine("högre än 5!");
-  }
+    Console.WriteLine("Gissa ett tal mellan 1 och 10:");
 
-  a++;
+    if (!int.TryParse(Console.ReadLine(), out gissning))
+    {
+     Console.WriteLine("Du måste skriva ett heltal!");
+    }
+    else if (gissning > rättTal)
+    {
+        Console.WriteLine("För högt!");
+    }
+    else if (gissning < rättTal)
+    {
+     Console.WriteLine("För lågt!");
+  }
+    else
+    {
+   Console.WriteLine("Rätt! Du gissade talet!");
+    }
 }
+Console.WriteLine("Tryck Enter för att avsluta");
+Console.ReadLine();
+
 
 
 
